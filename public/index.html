@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMI Calculator</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="wrap">
+    <div class="top">
+      <span class="tag">NODE.JS / EXPRESS</span>
+      <h1>BMI Calculator</h1>
+      <p class="sub">Enter your weight and height to get your Body Mass Index.</p>
+    </div>
+    <form class="card" id="f" action="/calculate-bmi" method="POST">
+      <label for="w">Weight (kg)</label>
+      <input id="w" name="weight" type="number" placeholder="70">
+      <label for="h">Height (m)</label>
+      <input id="h" name="height" type="number" placeholder="1.75">
+      <button type="submit">Calculate BMI</button>
+    </form>
+  </main>
+  <script>
+    document.getElementById('f').onsubmit = function (e) {
+      e.preventDefault();
+      let w = Number(document.getElementById('w').value);
+      let h = Number(document.getElementById('h').value);
+    };
+  </script>
+</body>
+</html>

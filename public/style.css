@@ -1,0 +1,166 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #0a0a0a;
+  color: #f5f5f5;
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 400px;
+}
+
+.top {
+  margin-bottom: 24px;
+}
+
+.tag {
+  display: inline-block;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: #888;
+  border: 1px solid #242424;
+  border-radius: 999px;
+  padding: 4px 10px;
+  margin-bottom: 14px;
+}
+
+h1 {
+  font-size: 32px;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  margin-bottom: 8px;
+}
+
+.sub {
+  font-size: 14px;
+  color: #888;
+  line-height: 1.5;
+}
+
+.card {
+  background: #141414;
+  border: 1px solid #242424;
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+label {
+  font-size: 12px;
+  color: #999;
+  margin-top: 4px;
+}
+
+input {
+  width: 100%;
+  background: #0a0a0a;
+  border: 1px solid #262626;
+  border-radius: 10px;
+  padding: 12px 14px;
+  color: #f5f5f5;
+  font-size: 15px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #666;
+}
+
+.msg {
+  font-size: 13px;
+  color: #f87171;
+  min-height: 16px;
+}
+
+button {
+  margin-top: 4px;
+  background: #f5f5f5;
+  color: #0a0a0a;
+  border: none;
+  border-radius: 999px;
+  padding: 12px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #dcdcdc;
+}
+
+.res {
+  margin-top: 16px;
+  padding: 18px 20px;
+  border-radius: 16px;
+  border: 1px solid #242424;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+.num {
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.cat {
+  font-size: 13px;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 999px;
+  border: 1px solid currentColor;
+}
+
+.blue {
+  background: #0f1b2d;
+  border-color: #1e3a5f;
+  color: #60a5fa;
+}
+
+.green {
+  background: #0f2419;
+  border-color: #1f4d35;
+  color: #4ade80;
+}
+
+.yellow {
+  background: #261e0c;
+  border-color: #523f14;
+  color: #facc15;
+}
+
+.red, .err {
+  background: #291212;
+  border-color: #5c2222;
+  color: #f87171;
+}
+
+.back {
+  display: inline-block;
+  margin-top: 16px;
+  color: #f5f5f5;
+  text-decoration: none;
+  font-size: 14px;
+  border: 1px solid #262626;
+  border-radius: 999px;
+  padding: 10px 18px;
+}
+
+.back:hover {
+  background: #1a1a1a;
+}
