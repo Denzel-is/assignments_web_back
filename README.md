@@ -36,4 +36,7 @@ Tested valid inputs (Underweight / Normal / Overweight / Obese) and invalid inpu
 ![Step 4](screenshots/step4.png)
 
 ## Work Process Summary
-Короче, сел разбираться с Нодой, сначала сидел как тот мем с котом "huh?", потом накатил Express — и оно реально заработало с полпинка. Прикрутил два роута, формулу BMI и проверку, чтобы юзер не мог вбить вес `-100` и сломать вселенную. Сверху накинул минималистичный дарк-стиль в духе `recent.design`, чтобы не стыдно было показать на защите. Итог: сервер крутится, BMI мутится, всё чисто и без лишнего спагетти — 10/10, it ain't much, but it's honest work.
+so firstly i init the node js project , then start to code the index with 
+the ai help , then i create the server in js with the node express : ex.const app = express(); 
+create the links throw the web and back , init the vars of width and height , using the formula  let bmi = w / (h * h); calculate. 
+then validate the numbers  and send the answet to request

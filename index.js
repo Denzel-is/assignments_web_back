@@ -3,10 +3,10 @@ const app = express();
 
 
 app.use(express.urlencoded({ extended: true }));
-// console.log(reg.body);
 app.use(express.static('public'));
 app.get('/', function (req, res) {
   res.sendFile(__dirname + '/public/index.html');
+  console.log(req.body);
 });
 
 app.post('/calculate-bmi', function (req, res) {
